@@ -1,0 +1,94 @@
+@media print {
+
+    * {
+        background: transparent !important;
+        color: black !important;
+        box-shadow: none !important;
+        text-shadow: none !important;
+    }
+
+    body {
+        font-family: serif;
+        font-size: 12pt;
+        line-height: 1.5;
+    }
+
+    nav,
+    .btn-primary,
+    .btn-reserver,
+    footer,
+    #media,
+    .trait,
+    .trait-centre {
+        display: none !important;
+    }
+
+    header {
+        height: auto;
+        background: none;
+        text-align: center;
+        margin-bottom: 30px;
+    }
+
+    #logo {
+        width: 140px;
+        margin-bottom: 20px;
+    }
+
+    .hero {
+        height: auto;
+        padding: 0;
+    }
+
+    .hero h1 {
+        font-size: 26pt;
+        margin-bottom: 15px;
+    }
+
+    .hero p {
+        width: 100%;
+    }
+
+    section {
+        padding: 20px 0;
+        page-break-inside: avoid;
+    }
+
+    h2 {
+        font-size: 18pt;
+        margin-bottom: 15px;
+    }
+
+    .engagements-container,
+    .chiffres-container,
+    .plats-container,
+    #chef {
+        display: block;
+    }
+
+    .engagements-container article,
+    .chiffres-container article,
+    .plat {
+        margin-bottom: 20px;
+    }
+
+    .plat {
+        border: 1px solid #000;
+    }
+
+    img {
+        max-width: 100%;
+        height: auto;
+    }
+
+    a {
+        text-decoration: none;
+        color: black;
+    }
+
+    a::after {
+        content: " (" attr(href) ")";
+        font-size: 9pt;
+    }
+
+}
